@@ -1,0 +1,5 @@
+{
+  "name": "CivicSim",
+  "description": "AI-powered policy simulation platform for government policymakers to generate synthetic citizen personas and simulate community responses.",
+  "requestFramePermissions": []
+}
